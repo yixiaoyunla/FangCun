@@ -1,0 +1,56 @@
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@drawable/widget_surface"
+    android:orientation="vertical"
+    android:paddingHorizontal="9dp"
+    android:paddingBottom="12dp">
+
+    <include layout="@layout/widget_header" />
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1">
+
+        <FrameLayout
+            android:id="@+id/tile_0"
+            style="@style/FocusWidgetTile">
+            <TextView
+                android:id="@+id/mode_0"
+                style="@style/FocusWidgetLabel"
+                android:drawableTop="@drawable/ic_work"
+                android:text="工作" />
+        </FrameLayout>
+
+        <FrameLayout
+            android:id="@+id/tile_1"
+            style="@style/FocusWidgetTile">
+            <TextView
+                android:id="@+id/mode_1"
+                style="@style/FocusWidgetLabel"
+                android:drawableTop="@drawable/ic_sleep"
+                android:text="睡眠" />
+        </FrameLayout>
+
+        <FrameLayout
+            android:id="@+id/tile_2"
+            style="@style/FocusWidgetTile">
+            <TextView
+                android:id="@+id/mode_2"
+                style="@style/FocusWidgetLabel"
+                android:drawableTop="@drawable/ic_focus"
+                android:text="专注" />
+        </FrameLayout>
+
+        <FrameLayout
+            android:id="@+id/tile_3"
+            style="@style/FocusWidgetTile">
+            <TextView
+                android:id="@+id/mode_3"
+                style="@style/FocusWidgetLabel"
+                android:drawableTop="@drawable/ic_meeting"
+                android:text="会议" />
+        </FrameLayout>
+    </LinearLayout>
+</LinearLayout>

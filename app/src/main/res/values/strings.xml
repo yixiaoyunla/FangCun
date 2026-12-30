@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">方寸</string>
+    <string name="tile_label">情景模式</string>
+    <string name="widget_name">常用专注模式 4×2</string>
+    <string name="widget_name_square">常用专注模式 2×2</string>
+    <string name="widget_name_tall">常用专注模式 2×4</string>
+    <string name="widget_name_slim">常用专注模式 4×1</string>
+    <string name="widget_description">轻点切换常用模式，再次轻点关闭</string>
+</resources>

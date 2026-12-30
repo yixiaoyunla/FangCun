@@ -1,0 +1,27 @@
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="44dp"
+    android:paddingHorizontal="7dp">
+    <TextView
+        android:id="@+id/widget_title"
+        android:layout_width="0dp"
+        android:layout_weight="1"
+        android:layout_height="match_parent"
+        android:gravity="center_vertical"
+        android:text="专注模式"
+        android:textColor="@color/widget_text"
+        android:textStyle="bold"
+        android:textSize="16sp"
+        android:maxLines="1"
+        android:ellipsize="end" />
+    <TextView
+        android:id="@+id/widget_resume"
+        android:layout_width="wrap_content"
+        android:minWidth="44dp"
+        android:layout_height="match_parent"
+        android:gravity="center"
+        android:text="恢复计划"
+        android:textColor="@color/widget_blue"
+        android:textSize="14sp"
+        android:visibility="gone" />
+</LinearLayout>

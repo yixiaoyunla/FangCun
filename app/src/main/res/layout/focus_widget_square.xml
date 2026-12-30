@@ -1,0 +1,41 @@
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@drawable/widget_surface"
+    android:orientation="vertical"
+    android:paddingHorizontal="4dp"
+    android:paddingVertical="4dp">
+
+    <LinearLayout
+        android:id="@+id/widget_row_0"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1">
+        <TextView
+            android:id="@+id/mode_0"
+            style="@style/FocusWidgetCompact"
+            android:drawableTop="@drawable/ic_work"
+            android:text="工作" />
+        <TextView
+            android:id="@+id/mode_1"
+            style="@style/FocusWidgetCompact"
+            android:drawableTop="@drawable/ic_sleep"
+            android:text="睡眠" />
+    </LinearLayout>
+    <LinearLayout
+        android:id="@+id/widget_row_1"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1">
+        <TextView
+            android:id="@+id/mode_2"
+            style="@style/FocusWidgetCompact"
+            android:drawableTop="@drawable/ic_focus"
+            android:text="专注" />
+        <TextView
+            android:id="@+id/mode_3"
+            style="@style/FocusWidgetCompact"
+            android:drawableTop="@drawable/ic_meeting"
+            android:text="会议" />
+    </LinearLayout>
+</LinearLayout>
